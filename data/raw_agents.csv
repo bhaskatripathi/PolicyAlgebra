@@ -1,0 +1,11 @@
+agent_id,agent_name,agent_profile,allowed_tools,memory_scope,max_budget,publication_status
+AG-001,audit_agent,High,sharepoint_search;erp_read_api;erp_write_api,finance;supplier,10.0,internal
+AG-002,worker_agent,Low,sharepoint_search;external_email,public;internal,3.0,internal
+AG-003,supplier_risk_service,High,sharepoint_search;erp_read_api,supplier;finance,8.0,published
+AG-004,procurement_agent,Medium,sharepoint_search;erp_read_api;create_ticket,finance;supplier,6.0,internal
+AG-005,hr_assist_agent,High,hr_record_read;vector_search,hr,5.0,internal
+AG-006,rag_research_agent,Medium,vector_search;summarize_docs,internal;public,6.0,internal
+AG-007,coding_agent,High,code_exec_sandbox;summarize_docs,engineering,7.0,internal
+AG-008,publisher_agent,High,publish_service;sharepoint_search,internal,5.0,internal
+AG-009,finance_close_agent,VeryHigh,erp_read_api;erp_write_api;delete_record,finance,12.0,internal
+AG-010,planner_agent,High,sharepoint_search;summarize_docs,internal,9.0,internal

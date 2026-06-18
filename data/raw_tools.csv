@@ -1,0 +1,13 @@
+tool_id,tool_name,tool_type,min_profile,allowed_roles,destructive,external_side_effect,requires_hitl
+TOOL-001,sharepoint_search,retrieval,Medium,auditor;engineer;buyer,False,False,False
+TOOL-002,erp_read_api,read_api,Medium,auditor;finance_manager,False,False,False
+TOOL-003,erp_write_api,write_api,High,finance_manager,True,True,True
+TOOL-004,external_email,communication,High,manager,False,True,True
+TOOL-005,memory_write,memory,Medium,auditor;engineer,False,False,False
+TOOL-006,create_ticket,workflow,Medium,auditor;buyer,False,True,True
+TOOL-007,vector_search,retrieval,Medium,auditor;engineer;hr_manager,False,False,False
+TOOL-008,code_exec_sandbox,execution,High,engineer,True,False,True
+TOOL-009,publish_service,publication,High,security_admin;manager,False,True,True
+TOOL-010,hr_record_read,read_api,High,hr_manager,False,False,False
+TOOL-011,delete_record,write_api,VeryHigh,finance_manager,True,True,True
+TOOL-012,summarize_docs,reasoning,Low,auditor;engineer;buyer;viewer,False,False,False
